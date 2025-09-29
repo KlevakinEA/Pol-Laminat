@@ -1,0 +1,27 @@
+﻿<Window x:Class="Pol_Laminat.Windows.Partner"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pol_Laminat.Windows"
+        mc:Ignorable="d"
+        Title="Partner" Height="480" Width="300" Icon="/Windows/Мастер пол.ico">
+    <Grid>
+        <TextBox Margin="10,261,10,0" VerticalAlignment="Top" Background="#F4E8D3" Name="DirectorBox"/>
+        <TextBox Margin="10,315,10,0" VerticalAlignment="Top" Background="#F4E8D3" Name="PhoneBox" />
+        <TextBox Margin="10,207,10,0" VerticalAlignment="Top" Background="#F4E8D3" Name="AddressBox"/>
+        <TextBox Margin="10,369,10,0" VerticalAlignment="Top" Background="#F4E8D3" Name="EmailBox"/>
+        <TextBox Margin="10,153,10,0" VerticalAlignment="Top" Background="#F4E8D3" Name="RatingBox"/>
+        <TextBox Margin="10,41,10,0" VerticalAlignment="Top" Background="#F4E8D3" Name="NameBox" Foreground="#67BA80"/>
+        <ComboBox Margin="10,95,10,0" VerticalAlignment="Top" Background="#F4E8D3" Name="TypeBox"/>
+        <Label Content="Наименование" Margin="10,10,10,0" VerticalAlignment="Top" Foreground="#67BA80"/>
+        <Label Content="Тип" Margin="10,64,10,0" VerticalAlignment="Top"/>
+        <Label Content="Рейтинг" Margin="10,122,10,0" VerticalAlignment="Top"/>
+        <Label Content="Адрес" Margin="10,176,10,0" VerticalAlignment="Top"/>
+        <Label Content="ФИО директора" Margin="10,230,10,0" VerticalAlignment="Top"/>
+        <Label Content="Номер телефона" Margin="10,284,10,0" VerticalAlignment="Top"/>
+        <Label Content="Электронная почта" Margin="10,338,10,0" VerticalAlignment="Top"/>
+        <Button Content="Back" Margin="10,0,10,10" Background="#F4E8D3" Click="ButtonCloseClick" Height="20" VerticalAlignment="Bottom"/>
+        <Button Content="Save" Margin="10,0,10,35" Background="#F4E8D3" Foreground="#67BA80" Click="ButtonSaveClick" Height="20" VerticalAlignment="Bottom"/>
+    </Grid>
+</Window>

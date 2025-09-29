@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pol-Laminat", "Pol-Laminat\Pol-Laminat.csproj", "{745B520E-B362-4013-A496-D5E1CE628BAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{745B520E-B362-4013-A496-D5E1CE628BAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{745B520E-B362-4013-A496-D5E1CE628BAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{745B520E-B362-4013-A496-D5E1CE628BAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{745B520E-B362-4013-A496-D5E1CE628BAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {532251E7-D658-45DD-85F1-622BAA5B936B}
+	EndGlobalSection
+EndGlobal
